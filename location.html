@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayam Eyang – Location</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/navbar.css"/>
+  <link rel="stylesheet" href="css/location.css"/>
+  <script src="js/guard.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/images/logo.png" alt="Logo" onerror="this.style.display='none'"/>
+      <span>Ayam Eyang</span>
+    </div>
+    <a href="home.html"     class="nav-link">🏠 Home</a>
+    <a href="menu.html"     class="nav-link">🍽 Menu</a>
+    <a href="about.html"    class="nav-link">ℹ About</a>
+    <a href="gallery.html"  class="nav-link">🖼 Gallery</a>
+    <a href="location.html" class="nav-link active">📍 Location</a>
+    <button class="btn-logout" id="btn-logout">Keluar</button>
+  </nav>
+
+  <div class="page-content">
+    <div class="loc-wrap">
+      <h2>Lokasi Kami</h2>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.5!2d107.608!3d-6.937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTYnMTMuMiJTIDEwN8KwMzYnMjguOCJF!5e0!3m2!1sid!2sid!4v1"
+          width="100%" height="320" style="border:0;border-radius:12px" allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-card"><h4>📍 Alamat</h4><p>Jl. Karees Kulon No. 11/33<br>Bandung, Jawa Barat</p></div>
+        <div class="loc-card"><h4>🕐 Jam Buka</h4><p>Senin – Minggu<br>10.00 – 21.00 WIB</p></div>
+        <div class="loc-card"><h4>📞 Kontak</h4><p>WhatsApp:<br>0812-XXXX-XXXX</p></div>
+        <div class="loc-card"><h4>📱 Media Sosial</h4><p>Instagram:<br>@ayameyang</p></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">© 2024 Ayam Eyang</footer>
+  <script src="js/navbar.js"></script>
+</body>
+</html>

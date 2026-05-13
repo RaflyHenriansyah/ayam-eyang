@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayam Eyang – Gallery</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/navbar.css"/>
+  <link rel="stylesheet" href="css/gallery.css"/>
+  <script src="js/guard.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/images/logo.png" alt="Logo" onerror="this.style.display='none'"/>
+      <span>Ayam Eyang</span>
+    </div>
+    <a href="home.html"     class="nav-link">🏠 Home</a>
+    <a href="menu.html"     class="nav-link">🍽 Menu</a>
+    <a href="about.html"    class="nav-link">ℹ About</a>
+    <a href="gallery.html"  class="nav-link active">🖼 Gallery</a>
+    <a href="location.html" class="nav-link">📍 Location</a>
+    <button class="btn-logout" id="btn-logout">Keluar</button>
+  </nav>
+
+  <div class="page-content">
+    <div class="gallery-wrap">
+      <div class="gallery-grid">
+        <div class="gal-item"><img src="assets/images/gallery/foto1.jpg" alt="Suasana 1" onerror="this.outerHTML='<div class=gal-ph>🏠</div>'"/></div>
+        <div class="gal-item"><img src="assets/images/gallery/foto2.jpg" alt="Suasana 2" onerror="this.outerHTML='<div class=gal-ph>🍗</div>'"/></div>
+        <div class="gal-item"><img src="assets/images/gallery/foto3.jpg" alt="Suasana 3" onerror="this.outerHTML='<div class=gal-ph>🪑</div>'"/></div>
+        <div class="gal-item"><img src="assets/images/gallery/foto4.jpg" alt="Suasana 4" onerror="this.outerHTML='<div class=gal-ph>🌶️</div>'"/></div>
+        <div class="gal-item"><img src="assets/images/gallery/foto5.jpg" alt="Suasana 5" onerror="this.outerHTML='<div class=gal-ph>🍳</div>'"/></div>
+        <div class="gal-item"><img src="assets/images/gallery/foto6.jpg" alt="Suasana 6" onerror="this.outerHTML='<div class=gal-ph>☕</div>'"/></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:999;align-items:center;justify-content:center">
+      <img id="lb-img" style="max-width:90%;max-height:90vh;border-radius:8px"/>
+      <span onclick="document.getElementById('lightbox').style.display='none'" style="position:fixed;top:20px;right:30px;font-size:36px;color:#fff;cursor:pointer">×</span>
+    </div>
+  </div>
+
+  <footer class="footer">© 2024 Ayam Eyang</footer>
+  <script src="js/navbar.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

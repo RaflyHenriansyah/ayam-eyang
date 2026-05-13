@@ -1,0 +1,81 @@
+.hero {
+  position: relative;
+  min-height: 480px;
+  background: #f8f4ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4rem 2rem 7rem;
+}
+
+.hero-content { text-align: center; position: relative; z-index: 1; }
+
+.hero-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 90px;
+  color: #1a1008;
+  display: block;
+  line-height: 1.1;
+}
+
+.hero-bold {
+  font-family: 'Playfair Display', serif;
+  font-size: 88px;
+  font-weight: 700;
+  color: #0f0804;
+  letter-spacing: -1px;
+}
+
+.hero-sub {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  letter-spacing: .35em;
+  color: #2a1a0a;
+  margin-top: 8px;
+}
+
+.hero-est {
+  font-size: 15px;
+  letter-spacing: .25em;
+  color: #5a4a3a;
+  margin-top: 8px;
+}
+
+.wave-container {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 120px;
+  pointer-events: none;
+}
+
+.wave-svg { width: 100%; display: block; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feat-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.feat-icon { font-size: 32px; margin-bottom: 12px; }
+.feat-card h3 { font-family: 'Playfair Display', serif; font-size: 16px; color: #3b1a0a; margin-bottom: 8px; }
+.feat-card p  { font-size: 13px; color: var(--muted); line-height: 1.7; }
+
+.footer {
+  background: #3b1a0a;
+  color: #d4b08a;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 13px;
+}

@@ -1,0 +1,7 @@
+.loc-wrap { max-width: 900px; margin: 0 auto; padding: 3rem 2rem; }
+.loc-wrap h2 { font-family: 'Playfair Display', serif; font-size: 32px; color: #3b1a0a; text-align: center; margin-bottom: 1.5rem; }
+.map-container { margin-bottom: 1.5rem; border-radius: 12px; overflow: hidden; border: 1px solid #d4b08a; }
+.loc-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; }
+.loc-card { background: #fff; border: 1px solid #e2c9a8; border-radius: 12px; padding: 1.2rem; }
+.loc-card h4 { font-size: 13px; color: #7b2020; font-weight: 700; margin-bottom: 6px; }
+.loc-card p  { font-size: 13px; color: #7a5c3e; line-height: 1.7; }

@@ -1,0 +1,4 @@
+[
+  { "email": "admin@ayameyang.com", "password": "eyang123", "role": "admin" },
+  { "email": "user@ayameyang.com",  "password": "user123",  "role": "user" }
+]

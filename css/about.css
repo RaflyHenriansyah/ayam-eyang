@@ -1,0 +1,10 @@
+.about-wrap { max-width: 900px; margin: 0 auto; padding: 3rem 2rem; text-align: center; }
+.about-wrap h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: #3b1a0a; margin-bottom: 1rem; }
+.about-desc { font-size: 15px; color: #3b1a0a; font-weight: 600; line-height: 1.8; }
+.about-divider { height: 1px; background: #c4845a; opacity: .3; margin: 1.5rem auto; }
+.about-cards { display: grid; grid-template-columns: repeat(3,1fr); border: 1px solid #d4b08a; }
+.about-card { padding: 2.5rem 1.5rem; border-right: 1px solid #d4b08a; }
+.about-card:last-child { border-right: none; }
+.about-icon { font-size: 36px; margin-bottom: 12px; }
+.about-card h4 { font-family: 'Playfair Display', serif; font-size: 15px; color: #3b1a0a; margin-bottom: 8px; font-weight: 700; }
+.about-card p  { font-size: 13px; color: #7a5c3e; line-height: 1.7; }

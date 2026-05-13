@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Lato:wght@300;400&display=swap');
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --coklat-tua: #7b2020;
+  --coklat-mid: #c4845a;
+  --krem: #fdf6ee;
+  --krem-card: #ffffff;
+  --teks-gelap: #3b1a0a;
+  --teks-mid: #7a5c3e;
+  --teks-muted: #9a7a5a;
+  --border: #e2c9a8;
+  --input-bg: #fdf6ee;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--krem); color: var(--teks-gelap); }
+a { text-decoration: none; }
+img { max-width: 100%; }

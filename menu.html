@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayam Eyang – Menu</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/navbar.css"/>
+  <link rel="stylesheet" href="css/menu.css"/>
+  <script src="js/guard.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/images/logo.png" alt="Logo" onerror="this.style.display='none'"/>
+      <span>Ayam Eyang</span>
+    </div>
+    <a href="home.html"     class="nav-link">🏠 Home</a>
+    <a href="menu.html"     class="nav-link active">🍽 Menu</a>
+    <a href="about.html"    class="nav-link">ℹ About</a>
+    <a href="gallery.html"  class="nav-link">🖼 Gallery</a>
+    <a href="location.html" class="nav-link">📍 Location</a>
+    <button class="btn-logout" id="btn-logout">Keluar</button>
+  </nav>
+
+  <div class="page-content">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-kategori="semua">Semua</button>
+      <button class="filter-btn" data-kategori="makanan">Makanan</button>
+      <button class="filter-btn" data-kategori="minuman">Minuman</button>
+    </div>
+    <div class="menu-grid" id="menu-grid"></div>
+  </div>
+
+  <footer class="footer">© 2024 Ayam Eyang</footer>
+  <script src="js/navbar.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

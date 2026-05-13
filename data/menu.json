@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nama": "Ayam Bakar", "kategori": "makanan", "harga": 25000, "gambar": "assets/images/menu/ayam-bakar.jpg" },
+  { "id": 2, "nama": "Ayam Goreng", "kategori": "makanan", "harga": 22000, "gambar": "assets/images/menu/ayam-goreng.jpg" },
+  { "id": 3, "nama": "Ayam Geprek", "kategori": "makanan", "harga": 23000, "gambar": "assets/images/menu/ayam-geprek.jpg" },
+  { "id": 4, "nama": "Es Teh Manis", "kategori": "minuman", "harga": 5000, "gambar": "assets/images/menu/es-teh.jpg" }
+]
